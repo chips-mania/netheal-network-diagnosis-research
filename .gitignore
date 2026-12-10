@@ -90,3 +90,9 @@ netheal-topology-generalization/results/_tmp_*
 /docs/research/official_benchmark/case_studies/2026-10-13_slowest_case/input_states_full.md
 /docs/research/official_benchmark/case_studies/2026-10-13_slowest_case/api_io_full.md
 /docs/research/**/raw/
+
+# Personal preparation documents are not project publication artifacts.
+/KT_AX_NW인프라_조사자료_2026-10-16.md
+/KT_NW인프라운용_면접_예상질문_20선.md
+/NetHeal_프로젝트_이해_가이드.html
+/이재원_이력서 및 자기소개서.docx

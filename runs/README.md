@@ -1,5 +1,9 @@
 # 실행 산출물
 
+최신 JEV 실행은 [2026-10-13 구조화 상태 평가](official_benchmark/jev/2026-10-13_structured_state_r01/)입니다. 100개 중 유형·위치 공동 성공 48개, 입력·API 오류 0건이며 [보고서](../docs/research/official_benchmark/reports/jev_structured_state_20261013.md)와 [요약 JSON](official_benchmark/jev/2026-10-13_structured_state_r01/summary.json)을 제공합니다. 아래 v2/v3/v4는 이전 실행 기록입니다.
+
+공개 저장소에는 요약·검증 결과를 포함하며 원본 로그와 대용량 가중치는 제외합니다. [공개 범위](../docs/portfolio_publication.md)를 확인하세요.
+
 | 폴더 | 실험 |
 |---|---|
 | [generalization](generalization/) | reliability v2, factorial v3 |
